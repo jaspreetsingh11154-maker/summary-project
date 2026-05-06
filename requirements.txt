@@ -1,5 +1,8 @@
-streamlit>=1.20.0
 PyPDF2>=3.0.0
 transformers>=4.30.0
 torch>=2.0.0
 youtube-transcript-api>=0.6.0
+bcrypt
+fastapi
+uvicorn
+python-multipart

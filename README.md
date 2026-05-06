@@ -1,14 +1,14 @@
-# 📚 Lecture Summarizer
+# 📚 NoteVault: Lecture Summarizer
 
-A modern, offline-first AI web application that automatically generates clear, concise summaries from your lecture materials. Built with Streamlit and powered by Hugging Face's Transformers.
+A modern, offline-first AI web application that automatically generates clear, concise summaries from your lecture materials. Built with **Next.js** and **FastAPI**, powered by Hugging Face's Transformers.
 
 ## ✨ Features
 
 - **Document Summarization**: Upload `.pdf` or `.txt` lecture notes to instantly generate an abstractive summary.
-- **YouTube Summarization**: Summarize educational YouTube videos quickly and accurately using transcript extraction. *(Supported by core requirements)*
-- **Raw Text Support**: Simply paste any block of text directly into the web interface.
+- **YouTube Summarization**: Summarize educational YouTube videos quickly and accurately using transcript extraction.
+- **Smart Note Management**: Organize notes into subject notebooks with a hierarchical sidebar.
 - **Multiple Formats**: Choose between Bullet Points, Short Paragraphs, or Brief Paragraphs.
-- **Offline Processing**: The AI model is cached locally. Once downloaded the first time, you never need an internet connection for document and text summarization!
+- **Offline AI Core**: The AI model is cached locally. After the first run, summarization works completely offline.
 
 ## 🚀 Setup
 
@@ -18,41 +18,41 @@ A modern, offline-first AI web application that automatically generates clear, c
    cd project
    ```
 
-2. **Create a virtual environment:**
+2. **Backend Setup (FastAPI):**
    ```bash
    python -m venv .venv
+   # Windows: .venv\Scripts\activate
+   # macOS/Linux: source .venv/bin/activate
+   pip install -r requirements.txt
    ```
 
-3. **Activate the virtual environment:**
-   - **Windows:**
-     ```bash
-     .venv\Scripts\activate
-     ```
-   - **macOS/Linux:**
-     ```bash
-     source .venv/bin/activate
-     ```
-
-4. **Install dependencies:**
+3. **Frontend Setup (Next.js):**
    ```bash
-   pip install -r requirements.txt
+   cd frontend
+   npm install
    ```
 
 ## 🎮 Usage
 
-1. Start the Streamlit server:
-   ```bash
-   streamlit run app.py
-   ```
+You need to run both the backend and the frontend.
 
-2. Your browser will automatically open to `http://localhost:8501`.
-3. Use the tabs to either upload a **Document** or paste raw **Text**.
-4. Select your preferred output format and click **Generate Summary**.
-5. Copy or download your summary when it finishes processing!
+1. **Start the Backend:**
+   ```bash
+   cd backend
+   python main.py
+   ```
+   *The API will be available at http://localhost:8000.*
+
+2. **Start the Frontend:**
+   ```bash
+   cd frontend
+   npm run dev
+   ```
+   *Open http://localhost:3000 to use NoteVault.*
 
 ## 📂 Project Structure
 
-- `app.py`: Main Streamlit web application.
-- `summarizer.py`: Core AI logic and local HuggingFace caching logic.
-- `requirements.txt`: Project dependencies.
-- `assets/`: Directory for UI screenshots and media.
+- `backend/`: FastAPI application, database logic, and AI summarization core.
+- `frontend/`: Next.js web interface built with Tailwind CSS and Lucide icons.
+- `requirements.txt`: Python dependencies.
+- `Notes/` & `Output/`: Directories for local file processing.
