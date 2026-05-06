@@ -1,0 +1,33 @@
+﻿python : 2026-05-05 23:31:51,877 - INFO - Checking if sshleifer/distilbart-cnn-12-6 is already downloaded...
+At line:1 char:1
++ python summarizer.py dummy_input > output.log 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-05-05 23:3...y downloaded...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-05-05 23:31:52,051 - INFO - Model not found locally. Downloading now... This will happen only once.
+2026-05-05 23:31:52,887 - INFO - HTTP Request: HEAD 
+https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits 
+and faster downloads.
+2026-05-05 23:31:52,888 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a 
+HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-05 23:31:52,933 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sshleifer/distilbar
+t-cnn-12-6/a4f8f3ea906ed274767e9906dbaede7531d660ff/config.json "HTTP/1.1 200 OK"
+2026-05-05 23:31:53,243 - INFO - HTTP Request: HEAD 
+https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary 
+Redirect"
+2026-05-05 23:31:53,303 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sshleifer/distilbar
+t-cnn-12-6/a4f8f3ea906ed274767e9906dbaede7531d660ff/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-05-05 23:31:53,619 - INFO - HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6/tree
+/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-05-05 23:31:53,938 - INFO - HTTP Request: GET 
+https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-05-05 23:31:54,427 - INFO - HTTP Request: HEAD 
+https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-05 23:31:54,488 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sshleifer/distilbar
+t-cnn-12-6/a4f8f3ea906ed274767e9906dbaede7531d660ff/config.json "HTTP/1.1 200 OK"
+2026-05-05 23:31:54,807 - INFO - HTTP Request: HEAD 
+https://huggingface.co/sshleifer/distilbart-cnn-12-6/resolve/main/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-05-05 23:31:55,227 - INFO - HTTP Request: GET https://huggingface.co/api/models/sshleifer/distilbart-cnn-12-6/xet-
+read-token/a4f8f3ea906ed274767e9906dbaede7531d660ff "HTTP/1.1 200 OK"
